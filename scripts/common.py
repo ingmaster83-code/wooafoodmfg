@@ -7,7 +7,7 @@ OUT = ROOT / "_site"
 BASE = "https://wooafoodmfg.wooahouse.com"
 SITE = "우아식품제조"
 ICON = "🏭"
-NAVER_TOKEN = ""  # 네이버 서치어드바이저 소유확인 메타 태그 값
+NAVER_TOKEN = "a327b5eaa38427fc3834a7ba8be0f98e9ec61af1"  # 네이버 서치어드바이저 소유확인 메타 태그 값
 esc = html.escape
 
 NAV = [("식품제조업체 찾기", "/"), ("지역별", "/region/"), ("종류별", "/type/"), ("최근 인허가", "/new/"), ("이용 안내", "/guide/")]
